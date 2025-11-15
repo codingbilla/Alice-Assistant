@@ -1,0 +1,7 @@
+# Alice AI Agent - Required Packages
+pyttsx3==2.90
+comtypes==1.1.14
+SpeechRecognition==3.10.0
+pyaudio==0.2.11
+requests==2.31.0
+python-dateutil==2.8.2
